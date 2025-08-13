@@ -1,0 +1,5 @@
+Ladder size: 2
+Number of shortest ladders: 1
+
+ache
+acne

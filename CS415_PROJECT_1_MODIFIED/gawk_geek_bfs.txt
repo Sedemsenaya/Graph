@@ -1,0 +1,9 @@
+Ladder size: 6
+Number of shortest ladders: 1
+
+gawk
+hawk
+hack
+heck
+geck
+geek

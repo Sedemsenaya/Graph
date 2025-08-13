@@ -1,0 +1,10 @@
+Ladder size: 7
+Number of shortest ladders: 1
+
+auto
+alto
+alts
+alas
+alan
+flan
+flat
